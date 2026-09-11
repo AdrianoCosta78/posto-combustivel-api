@@ -29,5 +29,10 @@ namespace PostoCombustivel.API.Repositories
                 }
             };
         }
+
+        public Combustivel? ObterPorId(int id)
+        {
+            return ObterTodos().FirstOrDefault(c => c.Id == id);
+        }  
     }
 }

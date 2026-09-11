@@ -9,6 +9,10 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 builder.Services.AddScoped<ICombustivelService, CombustivelService>();
 builder.Services.AddScoped<ICombustivelRepository, CombustivelRepository>();
+builder.Services.AddScoped<IAbastecimentosService, AbastecimentoService>();
+builder.Services.AddScoped<IAbastecimentoRepository, AbastecimentoRepository>();
+builder.Services.AddScoped<IAbastecimentosService, AbastecimentoService>();
+builder.Services.AddScoped<IAbastecimentoRepository, AbastecimentoRepository>();
 
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
